@@ -1,7 +1,16 @@
-# How to start a software project
+# Tamakkan: how to start a software project
 
 A handbook for any website or app, from the first idea to delivery.
 It works for a client or for your own idea, alone or in a team.
+
+## About and credit
+
+This handbook comes from what I learned in the **Tamakkan** course, *Web Development with AI*, Cohort 1 (Tanmia 360).
+
+- **Teacher:** Mosab Omaer ([mosabsomaer](https://github.com/mosabsomaer))
+- **Original course repo:** [mosabsomaer/tamakkan](https://github.com/mosabsomaer/tamakkan)
+
+This is my own summary in simple words, not an official course document. The "Working with AI" rules follow the 4Ds from Anthropic Academy, *AI Fluency: Framework and Foundations* (Dakan, Feller and Anthropic, CC BY-NC-SA 4.0).
 
 ## How to use this book
 
